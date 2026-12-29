@@ -1,5 +1,6 @@
 ### Apps
-- [**Dictra**](https://vlaskos.github.io/dictra-site/) - on-device voice keyboard for iOS with live translation. Coming soon.
+- **Dictra for iPhone** - voice keyboard that types what you say in any app and can translate it, on the device. [App Store](https://apps.apple.com/app/id6836313342) · [Website](https://vlaskos.github.io/dictra-site/#ios)
+- **Dictra for Mac** (beta) - dictation, translation and clipboard history, on the device. [Download](https://github.com/vlaskos/dictra/releases) · [Guide](https://github.com/vlaskos/dictra) · [Website](https://vlaskos.github.io/dictra-site/#macos)
 - [**CityBase**](https://apps.apple.com/ua/app/citybase/id1193629514) - iOS app for renting property directly from owners.
 
 ### Selected work
